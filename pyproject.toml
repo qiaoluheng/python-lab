@@ -1,0 +1,17 @@
+[project]
+name = "python-lab"
+version = "0.1.0"
+description = "Python+AI全栈学习实验室 - 跟随3个月学习计划"
+authors = [
+    {name = "qiaoluheng",email = "qiaoluheng@ipplus360.com"}
+]
+requires-python = "^3.12"
+dependencies = [
+    "requests (>=2.34.2,<3.0.0)",
+    "httpx (>=0.28.1,<0.29.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
